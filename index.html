@@ -168,7 +168,7 @@ li::before{content:"";position:absolute;left:2px;top:17px;width:11px;height:11px
  <div class="card">
   <h2><span class="tag">cómo nos organizaríamos.</span></h2>
   <ul>
-   <li>Cada uno en lo que mejor se le da: yo en lo creativo y lo artístico, tú bajándolo a tierra.</li>
+   <li>Los dos en todo: lo creativo y lo organizativo, sin parcelas.</li>
    <li>Reuniones casi a diario al principio, luego al ritmo que pida el proyecto.</li>
    <li>Un rato fijo para hablar de lo que no ha ido bien, antes de que pese.</li>
    <li>Las decisiones grandes, siempre entre los dos.</li>
@@ -183,59 +183,41 @@ li::before{content:"";position:absolute;left:2px;top:17px;width:11px;height:11px
 .roles b{display:block;font-weight:900;font-size:20px;text-transform:lowercase;margin-bottom:6px}
 .roles li{font-size:15px;padding:6px 0 6px 22px}
 .roles li::before{top:13px;width:9px;height:9px}
-.both{border-top:3px solid var(--yel);padding-top:10px;margin-top:4px}
-.both b{display:block;font-weight:900;font-size:20px;text-transform:lowercase;margin-bottom:6px}
-.both li{font-size:15px;padding:6px 0 6px 22px}
-.both li::before{top:13px;width:9px;height:9px}
 @media(max-width:420px){.roles{grid-template-columns:1fr}}
 .steps{counter-reset:m}
 .steps li{padding-left:0}
 .steps li::before{display:none}
 .steps li b{display:block;font-weight:900;color:var(--yel);text-transform:lowercase}
 </style>
-<section data-s="7" id="roles">
+<section data-s="7" id="lo-que-trae-cada-uno">
  <div class="card">
-  <h2><span class="tag">quién hace qué.</span></h2>
+  <h2><span class="tag">lo que trae cada uno.</span></h2>
   <div class="roles">
    <div><b>yo</b><ul>
-    <li>Concepto y nombre de cada evento.</li>
-    <li>Imagen, visuales y vídeo.</li>
-    <li>Artistas y sus equipos.</li>
-    <li>Redes y comunicación.</li>
-    <li>Merch y colaboraciones con marcas.</li>
+    <li>Una marca de ropa propia, levantada de cero.</li>
+    <li>Eventos con artistas y con sus equipos.</li>
+    <li>Contactos y clientes de música, moda e imagen.</li>
+    <li>Dedicación completa y dinero para arrancar.</li>
    </ul></div>
    <div><b>tú</b><ul>
-    <li>Salas y espacios.</li>
-    <li>Sonido y proveedores.</li>
-    <li>Permisos, logística y seguridad.</li>
-    <li>Presupuesto y control de riesgos.</li>
+    <li>La experiencia de haber hecho Alboroto: sabes qué funciona en una noche de techno y house.</li>
+    <li>Capacidad organizativa: planificas y no dejas cabos sueltos.</li>
+    <li>Contactos de espacios, proveedores y gente.</li>
    </ul></div>
   </div>
-  <p class="small">Line-up, precios y decisiones grandes: siempre entre los dos.</p>
  </div>
 </section>
 
-<section data-s="8" id="aportacion">
+<section data-s="8" id="una-cabeza">
  <div class="card">
-  <h2><span class="tag">lo que aportamos.</span></h2>
-  <div class="roles">
-   <div><b>yo</b><ul>
-    <li>Visión creativa y artística: que cada evento tenga una idea detrás.</li>
-    <li>Experiencia levantando una marca propia y en eventos con artistas y sus equipos.</li>
-    <li>Contactos y clientes de música, moda e imagen.</li>
-    <li>Dedicación completa y dinero para arrancar y crecer.</li>
-   </ul></div>
-   <div><b>tú</b><ul>
-    <li>Experiencia haciendo Alboroto: sabes qué funciona en una noche de techno y house.</li>
-    <li>Capacidad organizativa: planificas, lo piensas dos veces y no dejas cabos sueltos.</li>
-    <li>Encuentras espacios, proveedores y gente.</li>
-    <li>Ves los riesgos antes de que lleguen.</li>
-   </ul></div>
-  </div>
-  <div class="both"><b>los dos</b><ul>
-   <li>Cabeza: pensamos el proyecto entero, no solo la fiesta.</li>
-   <li>Don de gentes: la gente viene por nosotros y vuelve por cómo la tratamos.</li>
-  </ul></div>
+  <h2><span class="tag">una sola cabeza.</span></h2>
+  <p class="lead">Aquí no hay un creativo y un organizador: los dos hacemos las dos cosas.</p>
+  <ul>
+   <li>Creamos juntos: el concepto, el sonido, la imagen y los artistas.</li>
+   <li>Organizamos juntos: salas, proveedores, permisos y presupuesto.</li>
+   <li>Decidimos juntos, siempre.</li>
+   <li>Y los dos tenemos don de gentes: la gente viene por nosotros y vuelve por cómo la tratamos.</li>
+  </ul>
  </div>
 </section>
 
@@ -277,7 +259,7 @@ li::before{content:"";position:absolute;left:2px;top:17px;width:11px;height:11px
 const secs=[...document.querySelectorAll('section[data-s]')];
 const S=secs.length;
 const dots=document.getElementById('dots');
-const names=['Inicio','Hoy','Dentro de un año','Dentro de dos años','Fuego y tierra','Lo aprendido','Organización','Quién hace qué','Lo que aportamos','Primeros 90 días','Final'];
+const names=['Inicio','Hoy','Dentro de un año','Dentro de dos años','Fuego y tierra','Lo aprendido','Organización','Lo que trae cada uno','Una sola cabeza','Primeros 90 días','Final'];
 dots.innerHTML=secs.map((s,i)=>`<a href="#${s.id}" aria-label="${names[i]}"></a>`).join('');
 const dotEls=[...dots.children];
 let cur=0;
